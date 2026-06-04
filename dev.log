@@ -1,0 +1,29 @@
+▲ Next.js 16.1.3 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://21.0.3.208:3000
+- Environments: .env
+
+✓ Starting...
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+✓ Ready in 517ms
+⚠ metadataBase property in metadata export is not set for resolving social open graph or twitter images, using "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+ GET / 200 in 2.1s (compile: 1992ms, render: 152ms)
+ GET / 200 in 44ms (compile: 2ms, render: 41ms)
+ GET / 200 in 49ms (compile: 2ms, render: 46ms)
+ GET / 200 in 35ms (compile: 2ms, render: 33ms)
+prisma:query SELECT `main`.`Course`.`id`, `main`.`Course`.`name`, `main`.`Course`.`duration`, `main`.`Course`.`description`, `main`.`Course`.`category`, `main`.`Course`.`createdAt`, `main`.`Course`.`updatedAt` FROM `main`.`Course` WHERE 1=1 ORDER BY `main`.`Course`.`category` ASC LIMIT ? OFFSET ?
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`User`.`id` FROM `main`.`User` WHERE `main`.`User`.`role` = ? LIMIT ? OFFSET ?) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`Course`.`id` FROM `main`.`Course` WHERE 1=1 LIMIT ? OFFSET ?) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`Feedback`.`id` FROM `main`.`Feedback` WHERE 1=1 LIMIT ? OFFSET ?) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`Complaint`.`id` FROM `main`.`Complaint` WHERE 1=1 LIMIT ? OFFSET ?) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`User`.`id` FROM `main`.`User` WHERE `main`.`User`.`role` = ? LIMIT ? OFFSET ?) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`Complaint`.`id` FROM `main`.`Complaint` WHERE `main`.`Complaint`.`status` = ? LIMIT ? OFFSET ?) AS `sub`
+prisma:query SELECT `main`.`Notice`.`id`, `main`.`Notice`.`message`, `main`.`Notice`.`active`, `main`.`Notice`.`createdAt`, `main`.`Notice`.`updatedAt` FROM `main`.`Notice` WHERE `main`.`Notice`.`active` = ? ORDER BY `main`.`Notice`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /api/courses 200 in 322ms (compile: 255ms, render: 67ms)
+ GET /api/stats 200 in 326ms (compile: 285ms, render: 41ms)
+ GET /api/notices 200 in 333ms (compile: 314ms, render: 19ms)
+ GET / 200 in 51ms (compile: 2ms, render: 49ms)
